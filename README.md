@@ -12,6 +12,43 @@
 
 Renovate AI — самостоятельный продуктовый проект, объединяющий планирование помещений, визуализацию интерьера, подбор мебели и материалов, расчёт сметы и интеллектуальную помощь при ремонте.
 
+## Скриншоты приложения
+
+Реальные скриншоты текущей Android-сборки Renovate AI. Нажмите на изображение, чтобы открыть его в полном размере.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="screenshots/01-home.webp"><img src="screenshots/01-home.webp" width="240" alt="Главный экран и проекты"></a><br>
+      <strong>Главный экран и проекты</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="screenshots/02-plan-editor.webp"><img src="screenshots/02-plan-editor.webp" width="240" alt="2D-редактор помещений"></a><br>
+      <strong>2D-редактор помещений</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="screenshots/03-3d-view.webp"><img src="screenshots/03-3d-view.webp" width="240" alt="3D-визуализация интерьера"></a><br>
+      <strong>3D-визуализация интерьера</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="screenshots/04-room-objects.webp"><img src="screenshots/04-room-objects.webp" width="240" alt="Управление объектами"></a><br>
+      <strong>Управление объектами</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="screenshots/05-estimate.webp"><img src="screenshots/05-estimate.webp" width="240" alt="Смета и экспорт PDF / Excel"></a><br>
+      <strong>Смета и экспорт PDF / Excel</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="screenshots/06-ai-assistant.webp"><img src="screenshots/06-ai-assistant.webp" width="240" alt="Интерфейс помощника проекта"></a><br>
+      <strong>Интерфейс помощника проекта</strong>
+    </td>
+  </tr>
+</table>
+
+Интерфейс помощника уже представлен в приложении; интеграция LLM проходит локальное тестирование.
+
 ## Возможности
 
 | Модуль | Назначение |
@@ -83,10 +120,6 @@ Codex и Claude используются для декомпозиции зад�
 - Завершение интеграции AI-помощника.
 - Развёртывание серверной части на VPS.
 - Подготовка к публикации в RuStore.
-
-## Демонстрация
-
-Скриншоты и видеозапись работы приложения будут добавлены отдельно.
 
 ## Автор
 
